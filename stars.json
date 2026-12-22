@@ -26,13 +26,13 @@
   {
     "full_name": "timschofield/webERP",
     "stargazers_count": 105,
-    "open_issues_count": 41,
-    "forks_count": 161
+    "open_issues_count": 39,
+    "forks_count": 162
   },
   {
     "full_name": "liberusoftware/project-real-estate-laravel-php-filament",
     "stargazers_count": 118,
-    "open_issues_count": 1,
+    "open_issues_count": 6,
     "forks_count": 76
   },
   {
@@ -49,15 +49,15 @@
   },
   {
     "full_name": "Dolibarr/dolibarr",
-    "stargazers_count": 7987,
-    "open_issues_count": 808,
-    "forks_count": 3671
+    "stargazers_count": 7999,
+    "open_issues_count": 795,
+    "forks_count": 3680
   },
   {
     "full_name": "innocommerce/innoshop",
     "stargazers_count": 673,
     "open_issues_count": 5,
-    "forks_count": 199
+    "forks_count": 200
   },
   {
     "full_name": "velstorelabs/velstore",
@@ -67,39 +67,39 @@
   },
   {
     "full_name": "orangehrm/orangehrm",
-    "stargazers_count": 1168,
+    "stargazers_count": 1169,
     "open_issues_count": 117,
-    "forks_count": 777
+    "forks_count": 779
   },
   {
     "full_name": "YetiForceCompany/YetiForceCRM",
-    "stargazers_count": 1785,
+    "stargazers_count": 1784,
     "open_issues_count": 83,
     "forks_count": 769
   },
   {
     "full_name": "espocrm/espocrm",
-    "stargazers_count": 3736,
-    "open_issues_count": 69,
-    "forks_count": 1085
+    "stargazers_count": 3745,
+    "open_issues_count": 70,
+    "forks_count": 1087
   },
   {
     "full_name": "4jean/lav_sms",
-    "stargazers_count": 1197,
+    "stargazers_count": 1200,
     "open_issues_count": 36,
     "forks_count": 727
   },
   {
     "full_name": "hrshadhin/school-management-system",
-    "stargazers_count": 1160,
+    "stargazers_count": 1163,
     "open_issues_count": 19,
-    "forks_count": 1003
+    "forks_count": 1004
   },
   {
     "full_name": "changeweb/Unifiedtransform",
-    "stargazers_count": 3013,
+    "stargazers_count": 3014,
     "open_issues_count": 165,
-    "forks_count": 1290
+    "forks_count": 1293
   },
   {
     "full_name": "kelvzxu/erp_laravel",
@@ -109,9 +109,9 @@
   },
   {
     "full_name": "aureuserp/aureuserp",
-    "stargazers_count": 12468,
-    "open_issues_count": 185,
-    "forks_count": 668
+    "stargazers_count": 12502,
+    "open_issues_count": 155,
+    "forks_count": 669
   },
   {
     "full_name": "gallib/laravel-short-url",
@@ -164,7 +164,7 @@
   {
     "full_name": "orchestral/canvas",
     "stargazers_count": 209,
-    "open_issues_count": 2,
+    "open_issues_count": 1,
     "forks_count": 13
   },
   {
@@ -176,7 +176,7 @@
   {
     "full_name": "makinacorpus/DbToolsBundle",
     "stargazers_count": 236,
-    "open_issues_count": 45,
-    "forks_count": 18
+    "open_issues_count": 46,
+    "forks_count": 19
   }
 ]
